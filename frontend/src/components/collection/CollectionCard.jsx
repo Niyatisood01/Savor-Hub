@@ -79,5 +79,3 @@ export const CollectionCard = ({ collection, onDelete = null }) => {
     </div>
   );
 };
-
-
