@@ -1,6 +1,6 @@
 import React from 'react';
 
-import { Link } from 'react-router-dom';
+import { Link } from  'react-router-dom';
 import { Bookmark, Lock, Trash2 } from 'lucide-react';
 import { getOptimizedImageUrl } from '../../utils/cloudinary.js';
 
